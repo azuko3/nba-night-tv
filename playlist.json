@@ -1,6 +1,22 @@
 {
   "1": [
     {
+      "id": "xAwoPpUt_-I",
+      "title": "Los Angeles Lakers vs Denver Nuggets Full Game Highlights - December 19, 2026 | NBA Season"
+    },
+    {
+      "id": "asnWxgJ2NTo",
+      "title": "Dallas Mavericks vs Chicago Bulls Full Game Highlights - December 19, 2026 | NBA Season"
+    },
+    {
+      "id": "nmfjkK6CsjM",
+      "title": "Orlando Magic vs Atlanta Hawks Full Game Highlights - December 19, 2026 | NBA Season"
+    },
+    {
+      "id": "H4KvZtaFKVQ",
+      "title": "Portland Trail Blazers vs Charlotte Hornets Full Game Highlights - December 19, 2026 | NBA Season"
+    },
+    {
       "id": "2uUbxGT-ZDE",
       "title": "Sacramento Kings vs New Orleans Pelicans Full Game Highlights - December 18, 2026 | NBA Season"
     },
@@ -23,22 +39,6 @@
     {
       "id": "8LjhGisRBDU",
       "title": "Houston Rockets vs Memphis Grizzlies Full Game Highlights - December 18, 2026 | NBA Season"
-    },
-    {
-      "id": "DCHPn8s-uK8",
-      "title": "Boston Celtics vs Utah Jazz Full Game Highlights - December 18, 2026 | NBA Season"
-    },
-    {
-      "id": "1EvZTtmrXlQ",
-      "title": "Detroit Pistons vs Cleveland Cavaliers Full Game Highlights - December 18, 2026 | NBA Season"
-    },
-    {
-      "id": "k_BdNV96iy0",
-      "title": "Los Angeles Lakers vs Minnesota Timberwolves Full Game Highlights - December 18, 2026 | NBA Season"
-    },
-    {
-      "id": "eQi3s6WRvfQ",
-      "title": "New York Knicks vs Washington Wizards Full Game Highlights - December 18, 2026 | NBA Season"
     }
   ],
   "2": [
@@ -97,10 +97,6 @@
     {
       "id": "tzlHyECzJ44",
       "title": "The NBA Went Completely NUTS Last Night\u2026"
-    },
-    {
-      "id": "rlyVp66iGIA",
-      "title": "All Hell Broke Loose In The NBA This Week..."
     },
     {
       "id": "uB8SE8Z7lYU",
@@ -185,60 +181,40 @@
   ],
   "3": [
     {
-      "id": "0XrXSGgsZNA",
-      "title": "When LeBron James Dropped 52 at MSG! \ud83d\udc51 \ud83d\udd25 | NBA Classic Games"
-    },
-    {
-      "id": "Mhgmn-cAtew",
-      "title": "2006 NBA All-Star Game (20th Anniversary) | NBA Classic"
-    },
-    {
-      "id": "pv-ctyGd_Ks",
-      "title": "The Last Time the Knicks Reached the NBA Finals (27 Years Later) | NBA Classic"
-    },
-    {
-      "id": "ibpPsCBF7Uo",
-      "title": "Melo\u2019s UNFORGETTABLE 62-Point Performance at The Garden | NBA Classic Game"
-    },
-    {
-      "id": "8L4PBAISybQ",
-      "title": "Dwight Howard\u2019s MONSTER 40-PT Performance Sends Magic To NBA Finals! | NBA Classic Game"
-    },
-    {
-      "id": "0LZf5Uz4hhs",
-      "title": "2003 NBA All-Star Game | NBA Classic Game"
-    },
-    {
-      "id": "c8IyLeTd7VE",
-      "title": "Larry Bird\u2019s LEGENDARY 60-PT Performance \u2618\ufe0f | NBA Classic Game"
-    },
-    {
-      "id": "myAuD3DmJMY",
-      "title": "Carmelo Anthony's 41-PT Game 4 Performance vs Miami's Big 3! | NBA Classic Game"
-    },
-    {
-      "id": "2gfuF26SRCA",
-      "title": "The Time Jeremy Lin Stunned The Lakers With 38 PTS At MSG | NBA Classic Game"
-    },
-    {
       "id": "2MnfBJd2d2E",
       "title": "Melo's ICONIC Easter Sunday OT Performance vs Bulls at MSG| April 8, 2012"
     },
     {
-      "id": "myAuD3DmJMY",
-      "title": "Carmelo Anthony's 41-PT Game 4 Performance vs Miami's Big 3! | NBA Classic Game"
-    },
-    {
-      "id": "kB84hDOKumo",
-      "title": "FULL 2011 NBA Dunk Contest (15th Anniversary)"
+      "id": "3KDpurMFx08",
+      "title": "1996 NBA All-Star Game:  MJ's Return | 30th Anniversary | NBA Classic"
     },
     {
       "id": "TiwNcm8c3Jc",
       "title": "The Steph Curry Game Nobody Will Ever Forget | 10th Anniversary | NBA Classic Game"
     },
     {
-      "id": "gXVGKFatags",
-      "title": "2020 All-Star Game: Team LeBron vs Team Giannis | NBA Classic"
+      "id": "j826vYweYfI",
+      "title": "The Spurs vs Knicks 2025 Emirates NBA Cup Championship \ud83c\udfc6 | Full Game"
+    },
+    {
+      "id": "kB84hDOKumo",
+      "title": "FULL 2011 NBA Dunk Contest (15th Anniversary)"
+    },
+    {
+      "id": "Mhgmn-cAtew",
+      "title": "2006 NBA All-Star Game (20th Anniversary) | NBA Classic"
+    },
+    {
+      "id": "myAuD3DmJMY",
+      "title": "Carmelo Anthony's 41-PT Game 4 Performance vs Miami's Big 3! | NBA Classic Game"
+    },
+    {
+      "id": "_RYBI2NZ6I0",
+      "title": "Splash Brothers Showdown | FULL 2015 NBA 3-Point Contest | NBA Classic"
+    },
+    {
+      "id": "8L4PBAISybQ",
+      "title": "Dwight Howard\u2019s MONSTER 40-PT Performance Sends Magic To NBA Finals! | NBA Classic Game"
     },
     {
       "id": "5U9k1U6nN-g",
@@ -249,26 +225,50 @@
       "title": "When Zach LaVine Changed the Dunk Contest Forever | The FULL 2015 Slam Dunk Contest!"
     },
     {
+      "id": "gXVGKFatags",
+      "title": "2020 All-Star Game: Team LeBron vs Team Giannis | NBA Classic"
+    },
+    {
+      "id": "0LZf5Uz4hhs",
+      "title": "2003 NBA All-Star Game | NBA Classic Game"
+    },
+    {
+      "id": "0XrXSGgsZNA",
+      "title": "When LeBron James Dropped 52 at MSG! \ud83d\udc51 \ud83d\udd25 | NBA Classic Games"
+    },
+    {
+      "id": "pv-ctyGd_Ks",
+      "title": "The Last Time the Knicks Reached the NBA Finals (27 Years Later) | NBA Classic"
+    },
+    {
       "id": "Su5Orfci3qA",
       "title": "Yao Ming vs Shaq: EPIC First Matchup | NBA Classic Game"
     },
     {
-      "id": "3KDpurMFx08",
-      "title": "1996 NBA All-Star Game:  MJ's Return | 30th Anniversary | NBA Classic"
+      "id": "c8IyLeTd7VE",
+      "title": "Larry Bird\u2019s LEGENDARY 60-PT Performance \u2618\ufe0f | NBA Classic Game"
     },
     {
-      "id": "_RYBI2NZ6I0",
-      "title": "Splash Brothers Showdown | FULL 2015 NBA 3-Point Contest | NBA Classic"
+      "id": "ibpPsCBF7Uo",
+      "title": "Melo\u2019s UNFORGETTABLE 62-Point Performance at The Garden | NBA Classic Game"
     },
     {
-      "id": "j826vYweYfI",
-      "title": "The Spurs vs Knicks 2025 Emirates NBA Cup Championship \ud83c\udfc6 | Full Game"
+      "id": "2gfuF26SRCA",
+      "title": "The Time Jeremy Lin Stunned The Lakers With 38 PTS At MSG | NBA Classic Game"
+    },
+    {
+      "id": "myAuD3DmJMY",
+      "title": "Carmelo Anthony's 41-PT Game 4 Performance vs Miami's Big 3! | NBA Classic Game"
     }
   ],
   "4": [
     {
       "id": "FIuDmIX-LiM",
       "title": "\"Mr.Morality\""
+    },
+    {
+      "id": "Nr_qUeGiuJs",
+      "title": "The NBA Bubble | A Re-Retrospective"
     },
     {
       "id": "_GjNws16CNQ",
@@ -309,6 +309,10 @@
     {
       "id": "KULboqRvhWU",
       "title": "Everyone Was Wrong About the Miami Heat"
+    },
+    {
+      "id": "nw0pyl5AveI",
+      "title": "The Bucks Ruined Their Franchise for GARY TRENT JR"
     },
     {
       "id": "SfrJvZ_OORQ",
@@ -385,21 +389,9 @@
     {
       "id": "u19wIEX3fYo",
       "title": "This is One of the NBA Trades of All Time"
-    },
-    {
-      "id": "Hloy4mdSw0o",
-      "title": "The Cavaliers are Completely Broken"
     }
   ],
   "5": [
-    {
-      "id": "PUwXtKCq0wc",
-      "title": "Luka Doncic Waves Bye to Wolves Fans After Dagger 3"
-    },
-    {
-      "id": "H8RgXlsodOA",
-      "title": "Warriors vs. Raptors - Controversial Ending"
-    },
     {
       "id": "4u8HDmp8V64",
       "title": "The Nuggets Traded Aaron Gordon To The Clippers..."
@@ -423,6 +415,10 @@
     {
       "id": "bzp5CgxAvAI",
       "title": "The Bulls Are Winning Basketball Games..."
+    },
+    {
+      "id": "_Jxqe-wY-Yg",
+      "title": "NBA Trade Season Is About To Get WILD"
     },
     {
       "id": "Qrc1uifdIPM",
@@ -477,8 +473,8 @@
       "title": "These NBA Stories Need More Attention"
     },
     {
-      "id": "4BLn4ehA7rw",
-      "title": "My Way Too Early NBA Trade Deadline Predictions"
+      "id": "Nr_qUeGiuJs",
+      "title": "The NBA Bubble | A Re-Retrospective"
     },
     {
       "id": "_GjNws16CNQ",
@@ -495,150 +491,94 @@
   ],
   "6": [
     {
-      "id": "n5l8snURgmU",
-      "title": "Blazers 108, Pacers 100 | Avdija 22 and 10 (Cartoon Recap) #Shorts"
+      "id": "4pZFkDIvM98",
+      "title": "Deni Avdija ONE Assist From a Triple-Double as Blazers Stun Hornets in OT "
     },
     {
-      "id": "-Hco1ChxDrU",
-      "title": "They Finally Did It! Deni Avdija and Ja Morant End the Blazers' Losing Streak!\ud83d\udd25"
+      "id": "MrpOEqkYFts",
+      "title": "Deni Avdija 16 pts 12 rebs 9 asts vs Hornets 26/27 season"
     },
     {
-      "id": "B7LiwVSDTO8",
-      "title": "DENI AVDIJA dominated Indiana and left them crying: 22-10-7, wire to wire!"
+      "id": "zT16Y6YAqN0",
+      "title": "Cooper Flagg Scores 48, Deni Avdija Just Misses Triple-Double | NBA Fantasy Recap (Dec. 19, 2026)"
     },
     {
-      "id": "5q3Dg3-4YiI",
-      "title": "TOP PERFORMERS \u05e9\u05dc \u05d4\u05d9\u05d5\u05e0\u05d4 \u00b7 17.12: \u05d3\u05e0\u05d9 \u05d0\u05d1\u05d3\u05d9\u05d4 \u05e2\u05dd 22, \u05d8\u05d9\u05d9\u05e8\u05d9\u05e1 \u05de\u05e7\u05e1\u05d9 \u05e2\u05dd 31 \u05d5\u05e0\u05d9\u05e7\u05d9\u05d9\u05dc \u05d0\u05dc\u05db\u05e1\u05e0\u05d3\u05e8-\u05d5\u05d5\u05e7\u05e8 \u05e2\u05dd 32"
+      "id": "dkMYJcwzsK8",
+      "title": "Deni Avdija | every brick VS Hornets | Dec 19, 2026 #nba #lowlights #blazers"
     },
     {
-      "id": "xLDp3RBlajY",
-      "title": "\u05d3\u05e0\u05d9 \u05d0\u05d1\u05d3\u05d9\u05d4 \u05e0\u05d2\u05d3 \u05d0\u05d8\u05dc\u05e0\u05d8\u05d4 - \u05d4\u05d9\u05ea\u05e8\u05d5\u05e0\u05d5\u05ea \u05d5\u05d4\u05d7\u05e1\u05e8\u05d5\u05e0\u05d5\u05ea #\u05de\u05e2\u05e7\u05d1\u05d3\u05d9\u05d4"
+      "id": "e0yryppsmxk",
+      "title": "\u05d3\u05e0\u05d9 \u05d0\u05d1\u05d3\u05d9\u05d4 \u05e0\u05d2\u05d3 \u05e9\u05d0\u05e8\u05dc\u05d5\u05d8 - \u05e7\u05d5\u05e9\u05d9 \u05d1\u05e7\u05dc\u05d9\u05e2\u05d4 #\u05de\u05e2\u05e7\u05d1\u05d3\u05d9\u05d4"
     }
   ],
   "7": [
+    {
+      "id": "eUAg34K-f1s",
+      "title": "Luka Doncic is The MVP Right Now... and It's NOT CLOSE"
+    },
+    {
+      "id": "ofs9E5u32A8",
+      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Pick your Poison (Part 12/13)"
+    },
     {
       "id": "doXeWMB5tN8",
       "title": "Victor Wembanyama Predicts His MVP"
     },
     {
-      "id": "E2vFwgQO984",
-      "title": "The Twins Who Are Terrorizing The NBA"
+      "id": "7NR13hrizxI",
+      "title": "He pulled a GUN on his teammate #nba"
     },
     {
-      "id": "EbTUjMl2dIg",
-      "title": "The Case for Tim Duncan as the GOAT (10/14) - Teammates #NBA #GOAT #TimDuncan #Basketball"
-    },
-    {
-      "id": "HhxHQJ5uDc4",
-      "title": "In Defense of The Narrative"
-    },
-    {
-      "id": "ESAc1qq3oeg",
-      "title": "The Pettiest Move in NBA History"
-    },
-    {
-      "id": "weVIQtVC0yY",
-      "title": "A Race for the Ages"
-    },
-    {
-      "id": "tT-cYvdLTKY",
-      "title": "How Good Were The 2008 Celtics Actually?"
+      "id": "AoLjmPTw2Uw",
+      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - An Unbeatable Team (Part 9/13)"
     },
     {
       "id": "3llvO7ifLEs",
       "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Derek Fisher (Part 6/13)"
     },
     {
-      "id": "37JaffVa-8g",
-      "title": "LeBron vs Steph Curry - Every Time They Faced Off"
-    },
-    {
-      "id": "2Io_xJKcVIU",
-      "title": "Magic."
-    },
-    {
-      "id": "TJ6t26OMApk",
-      "title": "The Unfortunate Career of Lonzo Ball"
-    },
-    {
-      "id": "ABWuhBNBr8w",
-      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Playoff Dominance (Part 8/13)"
-    },
-    {
-      "id": "z9IAdk9D2aA",
-      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Star power AND Depth (Part 11/13)"
-    },
-    {
-      "id": "HXp_JFMDxdc",
-      "title": "The WORST Trade In NBA History"
-    },
-    {
-      "id": "uvLGIprSZ9g",
-      "title": "The FRAGILE Career of Joel Embiid"
-    },
-    {
-      "id": "I5MAsQMeTqU",
-      "title": "The Most Expensive Disaster In NBA History"
-    },
-    {
-      "id": "F6TKsrVwZm8",
-      "title": "How The Knicks Went From Disaster To NBA Champions"
-    },
-    {
-      "id": "3VBQB9EP2ME",
-      "title": "The Case for Tim Duncan as the GOAT (11/14) - Spurs Culture #NBA #GOAT #TimDuncan #Basketball"
-    },
-    {
-      "id": "gimJk2dHn8c",
-      "title": "The Player Legends Couldn't Stop"
-    },
-    {
-      "id": "gAKbUv6dV0g",
-      "title": "The Year Dwyane Wade Became The NBA's Best Player"
-    },
-    {
-      "id": "T4k8wdfCGmQ",
-      "title": "Steph Curry's Unanimous MVP Season Was Legendary"
-    },
-    {
-      "id": "o480VYidrGI",
-      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Rival Alpha Dogs (Part 3/13)"
-    },
-    {
-      "id": "BtLtaoI_EUM",
-      "title": "When Kobe Showed What REAL Leadership Looks Like"
-    },
-    {
-      "id": "u7G5Uc3AplU",
-      "title": "Black Michael Jordan Was BROKEN"
-    },
-    {
-      "id": "jGNAjeryCgI",
-      "title": "Shaq and Kobe HATED each other so much they fought #kobebryant #shaq #nba"
-    },
-    {
-      "id": "yyhACtg2IJU",
-      "title": "How Good Was Russell Westbrook Actually?"
-    },
-    {
-      "id": "UvjaK4db0bc",
-      "title": "The Case for Tim Duncan as the GOAT (9/14) - Duncan vs Shaq #NBA #GOAT #TimDuncan #Basketball"
+      "id": "RJe29TF2Nm0",
+      "title": "The Case for Tim Duncan as the GOAT (13/14) - Winning #NBA #GOAT #TimDuncan #Basketball"
     },
     {
       "id": "ohOgsOR85yA",
       "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - How Good Was Shaq? (Part 10/13)"
     },
     {
-      "id": "eUAg34K-f1s",
-      "title": "Luka Doncic is The MVP Right Now... and It's NOT CLOSE"
+      "id": "UHw7DkuLZow",
+      "title": "The Stories That Shaped NBA History"
     },
     {
-      "id": "oylptbHuP_s",
-      "title": "The Wildest Night In NBA History (Luka Doncic Trade)"
+      "id": "UvjaK4db0bc",
+      "title": "The Case for Tim Duncan as the GOAT (9/14) - Duncan vs Shaq #NBA #GOAT #TimDuncan #Basketball"
     },
     {
-      "id": "B0HDlAwA_No",
-      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - What's The Deal? (Part 1/13)"
+      "id": "3VBQB9EP2ME",
+      "title": "The Case for Tim Duncan as the GOAT (11/14) - Spurs Culture #NBA #GOAT #TimDuncan #Basketball"
+    },
+    {
+      "id": "FvQ90rYYJJU",
+      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - The Breaking Point (Part 5/13)"
+    },
+    {
+      "id": "p2G0z_FxxtU",
+      "title": "The Insane Media HATES Luka Doncic"
+    },
+    {
+      "id": "ESAc1qq3oeg",
+      "title": "The Pettiest Move in NBA History"
+    },
+    {
+      "id": "T4k8wdfCGmQ",
+      "title": "Steph Curry's Unanimous MVP Season Was Legendary"
+    },
+    {
+      "id": "E2vFwgQO984",
+      "title": "The Twins Who Are Terrorizing The NBA"
+    },
+    {
+      "id": "q1-ifNMgQ18",
+      "title": "Victor Wembanyama is Stupid"
     },
     {
       "id": "n61pjbPDbwo",
@@ -649,24 +589,24 @@
       "title": "A Defensive Nightmare"
     },
     {
-      "id": "yG1TDtoTeZw",
-      "title": "The Most Dominant Stretch of Basketball Ever"
+      "id": "jGNAjeryCgI",
+      "title": "Shaq and Kobe HATED each other so much they fought #kobebryant #shaq #nba"
     },
     {
-      "id": "tnL51Rp5E78",
-      "title": "The Steph Curry Effect the World Doesn't Appreciate"
+      "id": "oylptbHuP_s",
+      "title": "The Wildest Night In NBA History (Luka Doncic Trade)"
     },
     {
-      "id": "vO6WrqdMzzg",
-      "title": "A Disrespected BEAST: Alonzo Mourning"
+      "id": "o480VYidrGI",
+      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Rival Alpha Dogs (Part 3/13)"
     },
     {
-      "id": "p2uT3cEVbIg",
-      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Turning the Tide (Part 7/13)"
+      "id": "z9IAdk9D2aA",
+      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Star power AND Depth (Part 11/13)"
     },
     {
-      "id": "ofs9E5u32A8",
-      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Pick your Poison (Part 12/13)"
+      "id": "Dn3aL56-yFc",
+      "title": "The Most FORGOTTEN #1 Pick in NBA History"
     },
     {
       "id": "W9W-wUW27_4",
@@ -677,60 +617,92 @@
       "title": "The Ultimate NBA Defense Video"
     },
     {
-      "id": "UKcJpXUAFok",
-      "title": "A Frightening End to a Michael Jordan Record"
+      "id": "TJ6t26OMApk",
+      "title": "The Unfortunate Career of Lonzo Ball"
     },
     {
-      "id": "Nx1UHcWs_q8",
-      "title": "The Case for Tim Duncan as the GOAT (14/14) - Pop & Duncan #NBA #GOAT #TimDuncan #Basketball"
+      "id": "2Io_xJKcVIU",
+      "title": "Magic."
     },
     {
-      "id": "q1-ifNMgQ18",
-      "title": "Victor Wembanyama is Stupid"
+      "id": "u7G5Uc3AplU",
+      "title": "Black Michael Jordan Was BROKEN"
     },
     {
-      "id": "AoLjmPTw2Uw",
-      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - An Unbeatable Team (Part 9/13)"
+      "id": "B0HDlAwA_No",
+      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - What's The Deal? (Part 1/13)"
     },
     {
-      "id": "7NR13hrizxI",
-      "title": "He pulled a GUN on his teammate #nba"
+      "id": "uvLGIprSZ9g",
+      "title": "The FRAGILE Career of Joel Embiid"
+    },
+    {
+      "id": "gAKbUv6dV0g",
+      "title": "The Year Dwyane Wade Became The NBA's Best Player"
+    },
+    {
+      "id": "37JaffVa-8g",
+      "title": "LeBron vs Steph Curry - Every Time They Faced Off"
+    },
+    {
+      "id": "EbTUjMl2dIg",
+      "title": "The Case for Tim Duncan as the GOAT (10/14) - Teammates #NBA #GOAT #TimDuncan #Basketball"
+    },
+    {
+      "id": "gimJk2dHn8c",
+      "title": "The Player Legends Couldn't Stop"
     },
     {
       "id": "CnDABkgwvkc",
       "title": "The only real-life LeBron vs Jordan we'll ever see \ud83d\udc40 #lebronjames #jordan #nba"
     },
     {
-      "id": "UZ-1_NKq5Fg",
-      "title": "When Was LeBron Actually In His PRIME?"
+      "id": "4TvDeA4SXJE",
+      "title": "Why Michael Jordan Has the Greatest PEAK of All Time"
     },
     {
-      "id": "FvQ90rYYJJU",
-      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - The Breaking Point (Part 5/13)"
-    },
-    {
-      "id": "Dn3aL56-yFc",
-      "title": "The Most FORGOTTEN #1 Pick in NBA History"
-    },
-    {
-      "id": "ADs9jj0QzK8",
-      "title": "High school football LeBron was unreal #nfl #nba #lebronjames"
-    },
-    {
-      "id": "eOmvJzAcVUI",
-      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Basketball's Best Duo (Part 13/13)"
-    },
-    {
-      "id": "SQbTazDvsxE",
-      "title": "The Case for Tim Duncan as the GOAT (12/14) - Humility #NBA #GOAT #TimDuncan #Basketball"
+      "id": "tnL51Rp5E78",
+      "title": "The Steph Curry Effect the World Doesn't Appreciate"
     },
     {
       "id": "31ZyYtkKC40",
       "title": "Kevin Love DESERVES More RESPECT"
     },
     {
-      "id": "UHw7DkuLZow",
-      "title": "The Stories That Shaped NBA History"
+      "id": "BtLtaoI_EUM",
+      "title": "When Kobe Showed What REAL Leadership Looks Like"
+    },
+    {
+      "id": "I5MAsQMeTqU",
+      "title": "The Most Expensive Disaster In NBA History"
+    },
+    {
+      "id": "F6TKsrVwZm8",
+      "title": "How The Knicks Went From Disaster To NBA Champions"
+    },
+    {
+      "id": "ABWuhBNBr8w",
+      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Playoff Dominance (Part 8/13)"
+    },
+    {
+      "id": "p2uT3cEVbIg",
+      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Turning the Tide (Part 7/13)"
+    },
+    {
+      "id": "Nx1UHcWs_q8",
+      "title": "The Case for Tim Duncan as the GOAT (14/14) - Pop & Duncan #NBA #GOAT #TimDuncan #Basketball"
+    },
+    {
+      "id": "eOmvJzAcVUI",
+      "title": "Making the Case for the '01 Lakers as the Greatest Team Ever - Basketball's Best Duo (Part 13/13)"
+    },
+    {
+      "id": "oPZTPjVQo24",
+      "title": "The Most Under-Appreciated Players of All Time"
+    },
+    {
+      "id": "HXp_JFMDxdc",
+      "title": "The WORST Trade In NBA History"
     },
     {
       "id": "PnVDKkUIFKA",
@@ -741,17 +713,45 @@
       "title": "Every BANNED Player In NBA History"
     },
     {
-      "id": "RJe29TF2Nm0",
-      "title": "The Case for Tim Duncan as the GOAT (13/14) - Winning #NBA #GOAT #TimDuncan #Basketball"
+      "id": "weVIQtVC0yY",
+      "title": "A Race for the Ages"
     },
     {
-      "id": "p2G0z_FxxtU",
-      "title": "The Insane Media HATES Luka Doncic"
+      "id": "SQbTazDvsxE",
+      "title": "The Case for Tim Duncan as the GOAT (12/14) - Humility #NBA #GOAT #TimDuncan #Basketball"
     },
     {
-      "id": "oPZTPjVQo24",
-      "title": "The Most Under-Appreciated Players of All Time"
+      "id": "vO6WrqdMzzg",
+      "title": "A Disrespected BEAST: Alonzo Mourning"
+    },
+    {
+      "id": "yyhACtg2IJU",
+      "title": "How Good Was Russell Westbrook Actually?"
+    },
+    {
+      "id": "UZ-1_NKq5Fg",
+      "title": "When Was LeBron Actually In His PRIME?"
+    },
+    {
+      "id": "yG1TDtoTeZw",
+      "title": "The Most Dominant Stretch of Basketball Ever"
+    },
+    {
+      "id": "HhxHQJ5uDc4",
+      "title": "In Defense of The Narrative"
+    },
+    {
+      "id": "ADs9jj0QzK8",
+      "title": "High school football LeBron was unreal #nfl #nba #lebronjames"
+    },
+    {
+      "id": "UKcJpXUAFok",
+      "title": "A Frightening End to a Michael Jordan Record"
+    },
+    {
+      "id": "tT-cYvdLTKY",
+      "title": "How Good Were The 2008 Celtics Actually?"
     }
   ],
-  "updated_at": "2026-12-19T12:50:04.102875"
+  "updated_at": "2026-12-20T12:55:38.113796"
 }
